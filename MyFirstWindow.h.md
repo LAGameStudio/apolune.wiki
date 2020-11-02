@@ -1,4 +1,4 @@
-MyFirstWindow.h was created in the [GraphicsAddict](https://www.youtube.com/channel/UCx4VN8ihUqiredLoMe4rtNg) video about "Intro to GLWindow" introductory lesson.  [Check out the video!](https://www.youtube.com/channel/UCx4VN8ihUqiredLoMe4rtNg/videos)
+MyFirstWindow.h was created in the [GraphicsAddict](https://www.youtube.com/channel/UCx4VN8ihUqiredLoMe4rtNg) video about "Intro to GLWindow" introductory lesson.  [Check out the video!](https://youtu.be/ssCHI3iTAGU)
 ```cpp
 #pragma once
 
