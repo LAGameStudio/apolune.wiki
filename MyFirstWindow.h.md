@@ -1,6 +1,6 @@
 MyFirstWindow.h was created in the GraphicsAddict video about "Your First GLWindow" introductory lesson.
 
-```
+```cpp
 #pragma once
 
 #include "Art.h"
