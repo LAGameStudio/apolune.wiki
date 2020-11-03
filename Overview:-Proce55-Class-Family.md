@@ -4,7 +4,7 @@ I anecdotally cover this portion of the engine in the following video: [Overview
 
 ### Proce55or objects
 
-In its simplest form, a Proce55or is just a "miniature GLWindow", allowing you to define input interactivity (mouse,keyboard,etc) and keep animated objects with their own relative and individual states in a list.  In turn this derived class and its viewer/manager class can be "attached" to a GLWindow.  Most simply, without all of the extras of the other viewer/manager classes, Proce55or objects can be grouped in a Proce55ors list and its functionality invoked from your GLWindow, alongside other special layers you've created, to create a game or game view.  You can seen an example of the simplest form of these classes in action by watching the video [Intro to Proce55ors](https://www.youtube.com/watch?v=not-yet-available)
+In its simplest form, a Proce55or is just a "miniature GLWindow", allowing you to define input interactivity (mouse,keyboard,etc) and keep animated objects with their own relative and individual states in a list.  In turn this derived class and its viewer/manager class can be "attached" to a GLWindow.  Most simply, without all of the extras of the other viewer/manager classes, Proce55or objects can be grouped in a Proce55ors list and its functionality invoked from your GLWindow, alongside other special layers you've created, to create a game or game view.  You can seen an example of the simplest form of these classes in action by watching the video [Intro to Proce55ors](https://youtu.be/ssCHI3iTAGU)
 
 ### Viewers of Proce55or objects
 
