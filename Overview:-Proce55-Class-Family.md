@@ -11,7 +11,7 @@ This part of the code allows the following 2D worlds to be created:
 * ``class Proce55ors`` Simple lists of objects to be independently drawn and animation
 * ``class Zoned*`` Complex "zoned" large worlds where only parts of the world are active based on the camera/screen position.
 * ``class ZSorted*`` Z-sorted worlds like you might see in Double Dragon style platformer or a point-and-click adventure
-* ``class FireAndForget`` or include ``Wrapping`` or ``Limited`` Worlds that wrap, are limited  to a rectangle (don't wrap or wrap within an arbitrary size), or exist just to handle "fire and forget" particles
+* ``class FireAndForget*`` or include ``Wrapping`` or ``Limited`` Worlds that wrap, are limited  to a rectangle (don't wrap or wrap within an arbitrary size), or exist just to handle "fire and forget" particles
 * Parallax and/or animated textures (Render-to-Texture onto an FBO shown later in a 2D or 3D world) or backgrounds (when treated as a layer in a more complex system)
 
 These classes are specialized to different purposes, and range from simpler to more complicated.
