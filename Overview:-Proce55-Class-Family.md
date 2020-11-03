@@ -96,7 +96,7 @@ public:
   } else if ( input->KeyDown(DX_DOWN) ) for (int i = 0; i < (int)stars.length; i++) {
    stars[i].y += 1;
   }
-  if ( input->left ) { // input->left == 1 would limit to just 1 frame, acting like a click or mousedown test
+  if ( input->left ) { // input->leftReleased() would limit to just 1 per click
    Spaceman *s=new Spaceman;
    s->x=input->mxi;
    s->y=input->myi;
